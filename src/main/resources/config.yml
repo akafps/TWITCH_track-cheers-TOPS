@@ -1,0 +1,21 @@
+#Configuracion
+#Asegurate de editar todo.
+
+#Los parametros {username} y {cheers} seran reemplazados con el valor del sistema en la config de messages.
+
+#Formato de mensaje cuando se asigna un top en un archivo
+out_message: "{username} ha enviado en total {cheers} Cheers."
+
+#
+empty_message: "Sin TOP."
+
+#Cantidad de lugares del TOP (eso sera la cantidad de archivos para cada top)
+top_size: 2
+
+channel_config:
+  #Ingrese el nombre de usuario del BOT
+  bot_username: ""
+  #Ingrese la clave IRC del bot (Puede usar: https://www.twitchtools.com/chat-token) ejemplo: oauth:2e2e2s99g32uwjce22eextr0c65tews
+  bot_token: ""
+  #Ingrese el nombre del canal
+  channel_name: ""
